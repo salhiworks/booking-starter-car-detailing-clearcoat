@@ -36,7 +36,7 @@ show cars you detailed.
 
 | Package | Licence | Notes |
 |---|---|---|
-| `@profitstudio/booking-engine` 2.0.0-beta.3 | MIT | The booking engine and the packaged dashboard |
+| `@profitstudio/booking-engine` 2.0.0-beta.4 | MIT | The booking engine and the packaged dashboard |
 | `react`, `react-dom` | MIT | |
 | `@fontsource-variable/mona-sans` | OFL-1.1 | Typeface (Mona Sans, by GitHub) |
 
